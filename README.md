@@ -1,4 +1,4 @@
-<img width="100%" src="assets/banner.svg" alt="Simran Singh banner" />
+<img width="100%" src="banner.svg" alt="Simran Singh banner" />
 
 <h1 align="center">Hi, I'm Simran Singh 👋</h1>
 
