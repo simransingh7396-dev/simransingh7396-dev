@@ -1,6 +1,6 @@
 <img width="100%" src="banner.svg" alt="Simran Singh banner" />
 
-<h1 align="center">Hi, I'm Simran Singh 👋</h1>
+<h1 align="center">Hi, I'm Simran Singh </h1>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=900&color=38BDF8&center=true&vCenter=true&multiline=false&width=680&lines=CS+Student+%7C+Full-Stack+%26+AI+Builder;600%2B+DSA+Problems+%7C+LeetCode+1800%2B+%7C+CodeChef+2%E2%98%85;Open+Source+Contributor+%40+Meshery+%26+Sugar+Labs" alt="Typing SVG" />
@@ -21,7 +21,7 @@
 
 ---
 
-## 💫 About Me
+##  About Me
 
 I'm a Computer Science student at IIIT Agartala (CGPA 9.06) who cares about what happens under the hood once real users start clicking: data integrity, row-level access rules, predictable APIs, and turning unstructured data into reliable software.
 
@@ -31,7 +31,7 @@ I'm a Computer Science student at IIIT Agartala (CGPA 9.06) who cares about what
 
 ---
 
-## 💻 Tech Stack
+## Tech Stack
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,py,ts,js,react,nextjs,nodejs,express,flask&perline=10" /><br/><br/>
@@ -65,7 +65,7 @@ I'm a Computer Science student at IIIT Agartala (CGPA 9.06) who cares about what
 | [**Job Portal Backend**](https://github.com/simransingh7396-dev/Job-Portal-Backend) | Node.js, Express, MongoDB | 🟡 In progress |
 
 <details>
-<summary><b>📚 SemSav 2.0: Academic companion & notes PWA</b> &nbsp;🟢 Live</summary>
+<summary><b>SemSav 2.0: Academic companion & notes PWA</b> &nbsp;🟢 Live</summary>
 <br/>
 
 Students shouldn't have to dig through chaotic group chats for attendance math, verified study material, or offline access on patchy campus networks.
@@ -122,7 +122,7 @@ Tracked automatically in [`open-source-contributions`](https://github.com/simran
 
 ---
 
-## 🧭 How I Build
+##  How I Build
 
 | Principle | In practice |
 | :--- | :--- |
